@@ -1,0 +1,1508 @@
+[
+  {
+    "code": "10062",
+    "originalCode": "30410-M92-ZFZK2",
+    "newCode": "10062",
+    "nameZh": "C.D.I组/交流/进角"
+  },
+  {
+    "code": "10356",
+    "originalCode": "12251-LEB1-9000-CK",
+    "newCode": "10356",
+    "nameZh": "气缸头垫片"
+  },
+  {
+    "code": "10488",
+    "originalCode": "37224-APA-PT",
+    "newCode": "10488",
+    "nameZh": "米表线路/仪表线路"
+  },
+  {
+    "code": "10500",
+    "originalCode": "22121-HKE-HZ",
+    "newCode": "10500",
+    "nameZh": "离合珠/ 弘正"
+  },
+  {
+    "code": "10525",
+    "originalCode": "13111-A61-ZC",
+    "newCode": "10525",
+    "nameZh": "活塞销15*41"
+  },
+  {
+    "code": "10562",
+    "originalCode": "13111-ARA-PT",
+    "newCode": "10562",
+    "nameZh": "活塞销15*38"
+  },
+  {
+    "code": "10619",
+    "originalCode": "45121-ATE-PT-RED-B",
+    "newCode": "10619",
+    "nameZh": "前刹车圆盘/碟刹盘 红 铁"
+  },
+  {
+    "code": "10620",
+    "originalCode": "45121-ATE-PT-BLK-B",
+    "newCode": "10620",
+    "nameZh": "前刹车圆盘/碟刹盘 黑 铁"
+  },
+  {
+    "code": "10671",
+    "originalCode": "50504-Z6A-PT",
+    "newCode": "10671",
+    "nameZh": "大脚架套环 大脚架衬套10.2*29"
+  },
+  {
+    "code": "10698",
+    "originalCode": "12191-F6C-PT",
+    "newCode": "10698",
+    "nameZh": "气缸垫片/下垫"
+  },
+  {
+    "code": "10838",
+    "originalCode": "28120-M92-PT-B",
+    "newCode": "10838",
+    "nameZh": "起动盘总成 翻新"
+  },
+  {
+    "code": "10858",
+    "originalCode": "30401-T3A-PT",
+    "newCode": "10858",
+    "nameZh": "点火器胶套"
+  },
+  {
+    "code": "10860",
+    "originalCode": "28120-XB3-PT",
+    "newCode": "10860",
+    "nameZh": "起动盘总成 12珠"
+  },
+  {
+    "code": "10908",
+    "originalCode": "96001-06035-PT",
+    "newCode": "10908",
+    "nameZh": "右曲轴箱盖螺丝 10支35 2支100"
+  },
+  {
+    "code": "10926",
+    "originalCode": "14439-F6A-PT",
+    "newCode": "10926",
+    "nameZh": "杠头弹簧"
+  },
+  {
+    "code": "11181",
+    "originalCode": "070025-X3A-PT",
+    "newCode": "11181",
+    "nameZh": "全车贴纸 黑 红"
+  },
+  {
+    "code": "11327",
+    "originalCode": "11102-M9Q-FC",
+    "newCode": "11327",
+    "nameZh": "引擎吊架衬套（中轴套）28*22*10"
+  },
+  {
+    "code": "11328",
+    "originalCode": "11102-M9Q-ML-KOK",
+    "newCode": "11328",
+    "nameZh": "引擎吊架衬套（中轴套）"
+  },
+  {
+    "code": "11347",
+    "originalCode": "11192-F6C-PT",
+    "newCode": "11347",
+    "nameZh": "曲轴箱垫"
+  },
+  {
+    "code": "11348",
+    "originalCode": "11192-F6C-XS-SYM",
+    "newCode": "11348",
+    "nameZh": "曲轴箱垫"
+  },
+  {
+    "code": "11621",
+    "originalCode": "12191-F6C-XS-SYM",
+    "newCode": "11621",
+    "nameZh": "气缸垫片/下垫"
+  },
+  {
+    "code": "11634",
+    "originalCode": "12200-ANL-PT",
+    "newCode": "11634",
+    "nameZh": "单缸头 化油器版"
+  },
+  {
+    "code": "11635",
+    "originalCode": "12200-ARA-PT",
+    "newCode": "11635",
+    "nameZh": "单缸头 化油器版"
+  },
+  {
+    "code": "11636",
+    "originalCode": "12200-ARA-XS-SYM",
+    "newCode": "11636",
+    "nameZh": "汽缸头"
+  },
+  {
+    "code": "11673",
+    "originalCode": "1220A-ANL-PT",
+    "newCode": "11673",
+    "nameZh": "缸头总成 化油器版"
+  },
+  {
+    "code": "11674",
+    "originalCode": "1220A-ANL-XS-SYM",
+    "newCode": "11674",
+    "nameZh": "缸头总成 化油器版"
+  },
+  {
+    "code": "11675",
+    "originalCode": "1220A-ARA-PT",
+    "newCode": "11675",
+    "nameZh": "缸头总成"
+  },
+  {
+    "code": "11676",
+    "originalCode": "1220A-F6C-XS-SYM",
+    "newCode": "11676",
+    "nameZh": "缸头总成"
+  },
+  {
+    "code": "11697",
+    "originalCode": "12237-F6A-PT",
+    "newCode": "11697",
+    "nameZh": "气门导管(付)"
+  },
+  {
+    "code": "11710",
+    "originalCode": "12251-H6B-XJA-XS-SYM",
+    "newCode": "11710",
+    "nameZh": "气缸头垫片/上垫"
+  },
+  {
+    "code": "11741",
+    "originalCode": "12361-GY6-CK",
+    "newCode": "11741",
+    "nameZh": "放油螺帽(机油盖)"
+  },
+  {
+    "code": "11742",
+    "originalCode": "12361-M9Q-FC-M",
+    "newCode": "11742",
+    "nameZh": "放油螺帽(机油盖)中"
+  },
+  {
+    "code": "11744",
+    "originalCode": "1236A-FID-FC-A-SET",
+    "newCode": "11744",
+    "nameZh": "机油盖+油网+胶圈+弹簧"
+  },
+  {
+    "code": "11746",
+    "originalCode": "12391-ARA-PT",
+    "newCode": "11746",
+    "nameZh": "缸头胶圈"
+  },
+  {
+    "code": "11747",
+    "originalCode": "12391-ARA-XS-SYM",
+    "newCode": "11747",
+    "nameZh": "缸头胶圈"
+  },
+  {
+    "code": "11749",
+    "originalCode": "12391-F8A-PT",
+    "newCode": "11749",
+    "nameZh": "缸头胶圈"
+  },
+  {
+    "code": "11750",
+    "originalCode": "12391-F8A-XS-SYM",
+    "newCode": "11750",
+    "nameZh": "汽缸头盖垫片(缸头胶圈)"
+  },
+  {
+    "code": "11825",
+    "originalCode": "13001-ARA-SB",
+    "newCode": "11825",
+    "nameZh": "连杆"
+  },
+  {
+    "code": "11927",
+    "originalCode": "13111-ARA-XS-SYM",
+    "newCode": "11927",
+    "nameZh": "活塞销15*38"
+  },
+  {
+    "code": "11928",
+    "originalCode": "13111-GY6-CK",
+    "newCode": "11928",
+    "nameZh": "活塞销"
+  },
+  {
+    "code": "11929",
+    "originalCode": "13111-GY6-FC",
+    "newCode": "11929",
+    "nameZh": "活塞销"
+  },
+  {
+    "code": "11941",
+    "originalCode": "14100-ARA-PT",
+    "newCode": "11941",
+    "nameZh": "凸轮轴"
+  },
+  {
+    "code": "11942",
+    "originalCode": "14100-ARA-XS-SYM",
+    "newCode": "11942",
+    "nameZh": "凸轮轴"
+  },
+  {
+    "code": "12003",
+    "originalCode": "14401-F6A-PT",
+    "newCode": "12003",
+    "nameZh": "时规链 凸轮轴链条2*3*92"
+  },
+  {
+    "code": "12005",
+    "originalCode": "14401-F6C-HJ",
+    "newCode": "12005",
+    "nameZh": "时规链92"
+  },
+  {
+    "code": "12039",
+    "originalCode": "14401-M92-XS-SYM",
+    "newCode": "12039",
+    "nameZh": "凸轮轴链条/时规链2*3*94"
+  },
+  {
+    "code": "12092",
+    "originalCode": "1443A-F6A-PT-A",
+    "newCode": "12092",
+    "nameZh": "摇臂"
+  },
+  {
+    "code": "12093",
+    "originalCode": "1443A-F6A-PT-B",
+    "newCode": "12093",
+    "nameZh": "摇臂"
+  },
+  {
+    "code": "12094",
+    "originalCode": "1443A-F6A-XS-SYM",
+    "newCode": "12094",
+    "nameZh": "阀门摇臂"
+  },
+  {
+    "code": "12105",
+    "originalCode": "145-610-F6A-PT",
+    "newCode": "12105",
+    "nameZh": "压条"
+  },
+  {
+    "code": "12120",
+    "originalCode": "14520-ABA-FC",
+    "newCode": "12120",
+    "nameZh": "链条调整器/链顶"
+  },
+  {
+    "code": "12121",
+    "originalCode": "14520-FID125-ML",
+    "newCode": "12121",
+    "nameZh": "链条调整器(链顶)"
+  },
+  {
+    "code": "12126",
+    "originalCode": "14520-ybr-zc",
+    "newCode": "12126",
+    "nameZh": "链条调节器(链顶)"
+  },
+  {
+    "code": "12152",
+    "originalCode": "14711-F6A-XS-SYM",
+    "newCode": "12152",
+    "nameZh": "进气门"
+  },
+  {
+    "code": "12179",
+    "originalCode": "1471A-F6A-PT",
+    "newCode": "12179",
+    "nameZh": "进排气门/付"
+  },
+  {
+    "code": "12205",
+    "originalCode": "14721-F6A-XS-SYM",
+    "newCode": "12205",
+    "nameZh": "排气门"
+  },
+  {
+    "code": "12221",
+    "originalCode": "15100-F6C-PT",
+    "newCode": "12221",
+    "nameZh": "机油泵39T"
+  },
+  {
+    "code": "12250",
+    "originalCode": "15651-F6A-PT",
+    "newCode": "12250",
+    "nameZh": "机油尺125MM"
+  },
+  {
+    "code": "12251",
+    "originalCode": "15651-F6A-XS-SYM",
+    "newCode": "12251",
+    "nameZh": "机油尺"
+  },
+  {
+    "code": "12258",
+    "originalCode": "16046-ANA-PT",
+    "newCode": "12258",
+    "nameZh": "起动阀组(电子风门）"
+  },
+  {
+    "code": "12262",
+    "originalCode": "16100-F6S-XS-SYM",
+    "newCode": "12262",
+    "nameZh": "化油器/带感温DPD24JE00G"
+  },
+  {
+    "code": "12314",
+    "originalCode": "1610K-Z7A-PT",
+    "newCode": "12314",
+    "nameZh": "化油器/带感温"
+  },
+  {
+    "code": "12317",
+    "originalCode": "16111-Z7A-PT",
+    "newCode": "12317",
+    "nameZh": "化油器感温器 加热器"
+  },
+  {
+    "code": "12320",
+    "originalCode": "16142-AVNA-PT",
+    "newCode": "12320",
+    "nameZh": "真空活塞阀（吊桶）24MM"
+  },
+  {
+    "code": "12366",
+    "originalCode": "16950-M9Q-XS-SYM",
+    "newCode": "12366",
+    "nameZh": "油制/油杯总成"
+  },
+  {
+    "code": "12408",
+    "originalCode": "17200-ARA-XS-SYM",
+    "newCode": "12408",
+    "nameZh": "滤总/滤清器总成 化油器版"
+  },
+  {
+    "code": "12562",
+    "originalCode": "17910-ARA-PT",
+    "newCode": "12562",
+    "nameZh": "油门线 176CM"
+  },
+  {
+    "code": "12602",
+    "originalCode": "18291-M9Q-BFC-SPN",
+    "newCode": "12602",
+    "nameZh": "排气管垫片/双铜33mm"
+  },
+  {
+    "code": "12603",
+    "originalCode": "18291-M9Q-CFC-SPN_33MM",
+    "newCode": "12603",
+    "nameZh": "排气管垫片/黑"
+  },
+  {
+    "code": "12611",
+    "originalCode": "18301-F6C-PT",
+    "newCode": "12611",
+    "nameZh": "排气管弯管"
+  },
+  {
+    "code": "12677",
+    "originalCode": "18318-KAA-XS-SYM",
+    "newCode": "12677",
+    "nameZh": "排气管护热盖A"
+  },
+  {
+    "code": "12691",
+    "originalCode": "18319-KAA-XS-SYM",
+    "newCode": "12691",
+    "nameZh": "排气管护热盖B"
+  },
+  {
+    "code": "12696",
+    "originalCode": "1831A-7_-2PCS-FC",
+    "newCode": "12696",
+    "nameZh": "排气管1螺丝+1螺帽\\7#"
+  },
+  {
+    "code": "12697",
+    "originalCode": "1831A-FID-8_-2PCS-FC",
+    "newCode": "12697",
+    "nameZh": "排气管1螺丝+1螺帽\\8#"
+  },
+  {
+    "code": "12700",
+    "originalCode": "1831A-KAA-PT",
+    "newCode": "12700",
+    "nameZh": "排气管护盖 A+B"
+  },
+  {
+    "code": "12711",
+    "originalCode": "18647-ARA-PT",
+    "newCode": "12711",
+    "nameZh": "缸头盖管"
+  },
+  {
+    "code": "12736",
+    "originalCode": "19510-H69-XS-SYM",
+    "newCode": "12736",
+    "nameZh": "胶风叶 冷却风扇"
+  },
+  {
+    "code": "12739",
+    "originalCode": "19610-F6A-PT",
+    "newCode": "12739",
+    "nameZh": "风叶盖"
+  },
+  {
+    "code": "12740",
+    "originalCode": "19610-F6A-XS-SYM",
+    "newCode": "12740",
+    "nameZh": "风叶盖总成"
+  },
+  {
+    "code": "12758",
+    "originalCode": "1962A-F6A-PT",
+    "newCode": "12758",
+    "nameZh": "罩盖A+B"
+  },
+  {
+    "code": "12759",
+    "originalCode": "1962A-F6A-XS-SYM",
+    "newCode": "12759",
+    "nameZh": "罩盖A"
+  },
+  {
+    "code": "12768",
+    "originalCode": "1963A-F6A-XS-SYM",
+    "newCode": "12768",
+    "nameZh": "罩盖B"
+  },
+  {
+    "code": "12774",
+    "originalCode": "2020C-AR1-PTSY",
+    "newCode": "12774",
+    "nameZh": "二轴二齿"
+  },
+  {
+    "code": "12782",
+    "originalCode": "21200-A6A-XS-SYM",
+    "newCode": "12782",
+    "nameZh": "变速箱 齿轮箱"
+  },
+  {
+    "code": "12807",
+    "originalCode": "22101-FID-SQ",
+    "newCode": "12807",
+    "nameZh": "离合器外壳/不保"
+  },
+  {
+    "code": "12827",
+    "originalCode": "22102-M92-XS-SYM",
+    "newCode": "12827",
+    "nameZh": "驱动盘叶"
+  },
+  {
+    "code": "12859",
+    "originalCode": "2211A-ARA-SYM-XS",
+    "newCode": "12859",
+    "nameZh": "驱动盘（含珠）"
+  },
+  {
+    "code": "12860",
+    "originalCode": "2211A-F6C-FC",
+    "newCode": "12860",
+    "nameZh": "滑动式驱动盘+叶+肖"
+  },
+  {
+    "code": "12861",
+    "originalCode": "2211A-F6C-XS-SYM",
+    "newCode": "12861",
+    "nameZh": "驱动盘总成+叶+肖"
+  },
+  {
+    "code": "12898",
+    "originalCode": "22121-HKE-XS-SYM",
+    "newCode": "12898",
+    "nameZh": "离合珠/配重滚子组"
+  },
+  {
+    "code": "12927",
+    "originalCode": "22132-ARA-SQ",
+    "newCode": "12927",
+    "nameZh": "斜坡板边件/凳仔 滑动片"
+  },
+  {
+    "code": "13002",
+    "originalCode": "2301A-ANT-XS-SYM",
+    "newCode": "13002",
+    "nameZh": "皮带轮总成+盖"
+  },
+  {
+    "code": "13032",
+    "originalCode": "2301A-M92-PT",
+    "newCode": "13032",
+    "nameZh": "皮带轮总成+盖"
+  },
+  {
+    "code": "13060",
+    "originalCode": "23100-860-PT-A",
+    "newCode": "13060",
+    "nameZh": "皮带/860白纤+EDPM"
+  },
+  {
+    "code": "13061",
+    "originalCode": "23100-860-PT-EDPM",
+    "newCode": "13061",
+    "nameZh": "驱动皮带860 EDPM"
+  },
+  {
+    "code": "13067",
+    "originalCode": "23100-924-BD",
+    "newCode": "13067",
+    "nameZh": "驱动皮带924*22.7*28"
+  },
+  {
+    "code": "13091",
+    "originalCode": "23100-HCB-PT19_815",
+    "newCode": "13091",
+    "nameZh": "驱动皮带"
+  },
+  {
+    "code": "13127",
+    "originalCode": "23100-XMA-BD",
+    "newCode": "13127",
+    "nameZh": "驱动皮带860"
+  },
+  {
+    "code": "13140",
+    "originalCode": "23233-KV7-PT",
+    "newCode": "13140",
+    "nameZh": "皮带轮弹簧 驱动弹簧"
+  },
+  {
+    "code": "13155",
+    "originalCode": "23420-HHA-XS-SYM",
+    "newCode": "13155",
+    "nameZh": "副轴 D73 d32 44T 13t H65"
+  },
+  {
+    "code": "13164",
+    "originalCode": "23431-AR1-XS-SYM",
+    "newCode": "13164",
+    "nameZh": "最终轴"
+  },
+  {
+    "code": "13174",
+    "originalCode": "23432-AR1-XS-SYM",
+    "newCode": "13174",
+    "nameZh": "最终齿D90 d23 H24 24t-43T"
+  },
+  {
+    "code": "13228",
+    "originalCode": "28120-M92-PT",
+    "newCode": "13228",
+    "nameZh": "起动盘总成"
+  },
+  {
+    "code": "13229",
+    "originalCode": "28120-M92-XS-SYM",
+    "newCode": "13229",
+    "nameZh": "起动离合器外套"
+  },
+  {
+    "code": "13234",
+    "originalCode": "28120-XB3-XS-SYM",
+    "newCode": "13234",
+    "nameZh": "起动盘总成/6珠"
+  },
+  {
+    "code": "13244",
+    "originalCode": "28121-M92-PT",
+    "newCode": "13244",
+    "nameZh": "起动盘(单铁盘)+轴承"
+  },
+  {
+    "code": "13270",
+    "originalCode": "28250-ARA-PT",
+    "newCode": "13270",
+    "nameZh": "起动轴/打火轴141mm"
+  },
+  {
+    "code": "13271",
+    "originalCode": "28250-ARA-XS-SYM",
+    "newCode": "13271",
+    "nameZh": "起动轴/启动杆141MM"
+  },
+  {
+    "code": "13273",
+    "originalCode": "28250-F6C-XS-SYM",
+    "newCode": "13273",
+    "nameZh": "起动轴/启动杆 146MM"
+  },
+  {
+    "code": "13287",
+    "originalCode": "28281-ARA-PT",
+    "newCode": "13287",
+    "nameZh": "起动回位弹簧"
+  },
+  {
+    "code": "13288",
+    "originalCode": "28281-ARA-XS-SYM",
+    "newCode": "13288",
+    "nameZh": "起动回位弹簧"
+  },
+  {
+    "code": "13292",
+    "originalCode": "28300-F6C-PT",
+    "newCode": "13292",
+    "nameZh": "起动臂/起动杆"
+  },
+  {
+    "code": "13293",
+    "originalCode": "28300-F6C-XS-SYM",
+    "newCode": "13293",
+    "nameZh": "起动臂/起动杆"
+  },
+  {
+    "code": "13335",
+    "originalCode": "30400-T3A-HCE",
+    "newCode": "13335",
+    "nameZh": "C.D.I组/大"
+  },
+  {
+    "code": "13336",
+    "originalCode": "30400-T3A-XS-SYM",
+    "newCode": "13336",
+    "nameZh": "点火器C.D.I 大"
+  },
+  {
+    "code": "13346",
+    "originalCode": "30410-M92-ZFZK",
+    "newCode": "13346",
+    "nameZh": "C.D.I组/交流"
+  },
+  {
+    "code": "13347",
+    "originalCode": "30410-T3A-PT",
+    "newCode": "13347",
+    "nameZh": "C.D.I组"
+  },
+  {
+    "code": "13360",
+    "originalCode": "30511-SYM-PT",
+    "newCode": "13360",
+    "nameZh": "高压铜线"
+  },
+  {
+    "code": "13375",
+    "originalCode": "30700-FID-JS",
+    "newCode": "13375",
+    "nameZh": "火星塞盖(火嘴帽)金属铁"
+  },
+  {
+    "code": "13423",
+    "originalCode": "31120-H80-XS-SYM1",
+    "newCode": "13423",
+    "nameZh": "线圈 悍将2代8级 6线 半波 直流 大插"
+  },
+  {
+    "code": "13454",
+    "originalCode": "31200-ARA-PT",
+    "newCode": "13454",
+    "nameZh": "起动马达"
+  },
+  {
+    "code": "13543",
+    "originalCode": "31600-CT3-XS-SYM",
+    "newCode": "13543",
+    "nameZh": "整流器3L-3/小"
+  },
+  {
+    "code": "13575",
+    "originalCode": "31600-ZDA-KVJ-HCE",
+    "newCode": "13575",
+    "nameZh": "整流器HCE"
+  },
+  {
+    "code": "13576",
+    "originalCode": "31600-ZDA-PT",
+    "newCode": "13576",
+    "nameZh": "整流器/大"
+  },
+  {
+    "code": "13577",
+    "originalCode": "31600-ZDA-XS-SYM",
+    "newCode": "13577",
+    "nameZh": "整流器 硅"
+  },
+  {
+    "code": "13670",
+    "originalCode": "33121-ATA-PT",
+    "newCode": "13670",
+    "nameZh": "前大灯玻璃 1*50"
+  },
+  {
+    "code": "13697",
+    "originalCode": "33400-ATA-PT",
+    "newCode": "13697",
+    "nameZh": "前转灯/前转总1*50"
+  },
+  {
+    "code": "13698",
+    "originalCode": "33400-ATA-XS-SYM",
+    "newCode": "13698",
+    "nameZh": "右转向灯/前转总"
+  },
+  {
+    "code": "13747",
+    "originalCode": "33402-ATA-PT",
+    "newCode": "13747",
+    "nameZh": "前转灯壳 前方向灯壳1*200"
+  },
+  {
+    "code": "13760",
+    "originalCode": "33450-ATA-XS-SYM",
+    "newCode": "13760",
+    "nameZh": "左转向灯/前转总"
+  },
+  {
+    "code": "13788",
+    "originalCode": "33700-ATA-PT",
+    "newCode": "13788",
+    "nameZh": "尾灯总成"
+  },
+  {
+    "code": "13806",
+    "originalCode": "33702-ATA-PT",
+    "newCode": "13806",
+    "nameZh": "尾灯壳 后方向刹车灯壳1*25"
+  },
+  {
+    "code": "13820",
+    "originalCode": "33740-ABA-PT",
+    "newCode": "13820",
+    "nameZh": "牌照灯1*100"
+  },
+  {
+    "code": "13821",
+    "originalCode": "33740-ABA-XS-SYM",
+    "newCode": "13821",
+    "nameZh": "牌照灯"
+  },
+  {
+    "code": "13863",
+    "originalCode": "3501A-ABA-PT",
+    "newCode": "13863",
+    "nameZh": "套锁/圆胶头"
+  },
+  {
+    "code": "13864",
+    "originalCode": "3501A-ABA-XS-SYM",
+    "newCode": "13864",
+    "nameZh": "套锁/圆胶头"
+  },
+  {
+    "code": "14009",
+    "originalCode": "35150-FIDDLE-ZFZK-A",
+    "newCode": "14009",
+    "nameZh": "前大灯开关-A 5脚"
+  },
+  {
+    "code": "14064",
+    "originalCode": "35340-ARB-XS-SYM",
+    "newCode": "14064",
+    "nameZh": "后刹车灯开关（碟刹）左"
+  },
+  {
+    "code": "14073",
+    "originalCode": "35340-KBN-FC",
+    "newCode": "14073",
+    "nameZh": "前刹车灯开关/右方碟刹"
+  },
+  {
+    "code": "14085",
+    "originalCode": "35350-KBN-FC",
+    "newCode": "14085",
+    "nameZh": "刹车灯开关/左碟刹"
+  },
+  {
+    "code": "14117",
+    "originalCode": "3585A-35A-XS-SYM",
+    "newCode": "14117",
+    "nameZh": "起动磁性开关/继电器"
+  },
+  {
+    "code": "14120",
+    "originalCode": "37118-ANA-PT",
+    "newCode": "14120",
+    "nameZh": "(米表玻璃)2个黑胶"
+  },
+  {
+    "code": "14122",
+    "originalCode": "37119-ANA-PT",
+    "newCode": "14122",
+    "nameZh": "米表玻璃A 透明"
+  },
+  {
+    "code": "14142",
+    "originalCode": "37200-ANA-XS-SYM",
+    "newCode": "14142",
+    "nameZh": "米表总成 仪表"
+  },
+  {
+    "code": "14186",
+    "originalCode": "37205-ARB-PT",
+    "newCode": "14186",
+    "nameZh": "米表玻璃B"
+  },
+  {
+    "code": "14240",
+    "originalCode": "38300-T40-XS-SYM",
+    "newCode": "14240",
+    "nameZh": "闪光器"
+  },
+  {
+    "code": "14248",
+    "originalCode": "38301-T40-ZFZK",
+    "newCode": "14248",
+    "nameZh": "闪光器 圆形 两插"
+  },
+  {
+    "code": "14340",
+    "originalCode": "42601-F6N-PTJD",
+    "newCode": "14340",
+    "nameZh": "后轮总成 五孔碟刹 小孔"
+  },
+  {
+    "code": "14345",
+    "originalCode": "42601-X3A-PT",
+    "newCode": "14345",
+    "nameZh": "后轮总成 铝 大孔 APA200"
+  },
+  {
+    "code": "14483",
+    "originalCode": "43105-6-ARB-XS-SYM",
+    "newCode": "14483",
+    "nameZh": "后碟刹车片 来令片"
+  },
+  {
+    "code": "14485",
+    "originalCode": "43105-ARB-ZFZK",
+    "newCode": "14485",
+    "nameZh": "后刹车皮/后碟刹皮"
+  },
+  {
+    "code": "14534",
+    "originalCode": "4320A-ARB-PT",
+    "newCode": "14534",
+    "nameZh": "刹车下泵1*30 螺孔 中位中心距34mm"
+  },
+  {
+    "code": "14538",
+    "originalCode": "43450-ANA-PT",
+    "newCode": "14538",
+    "nameZh": "后刹线181CM"
+  },
+  {
+    "code": "14539",
+    "originalCode": "43450-ANA-XS-SYM",
+    "newCode": "14539",
+    "nameZh": "后刹线"
+  },
+  {
+    "code": "14567",
+    "originalCode": "43500-ARB-XMC-XS-SYM",
+    "newCode": "14567",
+    "nameZh": "左刹车上泵/后"
+  },
+  {
+    "code": "14630",
+    "originalCode": "44800-APA-PT",
+    "newCode": "14630",
+    "nameZh": "计速器/米齿"
+  },
+  {
+    "code": "14669",
+    "originalCode": "44830-APA-PT",
+    "newCode": "14669",
+    "nameZh": "碟米线 管长98CM"
+  },
+  {
+    "code": "14670",
+    "originalCode": "44830-APA-XS-SYM",
+    "newCode": "14670",
+    "nameZh": "里程线(米线)98cm 凌鹰碟刹头"
+  },
+  {
+    "code": "14711",
+    "originalCode": "45101-ARB-PT",
+    "newCode": "14711",
+    "nameZh": "刹车下泵附件/3个"
+  },
+  {
+    "code": "14786",
+    "originalCode": "45121-ATE-PT-BLK",
+    "newCode": "14786",
+    "nameZh": "前刹车圆盘/碟刹盘 黑"
+  },
+  {
+    "code": "14787",
+    "originalCode": "45121-ATE-PT-RED",
+    "newCode": "14787",
+    "nameZh": "前刹车圆盘/碟刹盘 红"
+  },
+  {
+    "code": "14788",
+    "originalCode": "45121-ATE-XS-SYM",
+    "newCode": "14788",
+    "nameZh": "前刹车圆盘/碟刹盘"
+  },
+  {
+    "code": "14824",
+    "originalCode": "45126-93-PT",
+    "newCode": "14824",
+    "nameZh": "前刹车油管"
+  },
+  {
+    "code": "14833",
+    "originalCode": "45127-220-000",
+    "newCode": "14833",
+    "nameZh": "刹车油管/220"
+  },
+  {
+    "code": "14842",
+    "originalCode": "45150-APA-ZFZK",
+    "newCode": "14842",
+    "nameZh": "前刹车皮/碟刹皮"
+  },
+  {
+    "code": "14847",
+    "originalCode": "45150-FA187-HJ",
+    "newCode": "14847",
+    "nameZh": "刹车片/碟刹 CB250 CB400"
+  },
+  {
+    "code": "14879",
+    "originalCode": "4520A-APA-PT",
+    "newCode": "14879",
+    "nameZh": "前刹车下泵"
+  },
+  {
+    "code": "14919",
+    "originalCode": "45500-AAA-PT",
+    "newCode": "14919",
+    "nameZh": "刹车上泵/右"
+  },
+  {
+    "code": "14920",
+    "originalCode": "45500-AAA-XS-SYM",
+    "newCode": "14920",
+    "nameZh": "前 右 刹车上泵"
+  },
+  {
+    "code": "14929",
+    "originalCode": "45530-APA-PT",
+    "newCode": "14929",
+    "nameZh": "左上泵"
+  },
+  {
+    "code": "15003",
+    "originalCode": "50300-FID-ZFZK",
+    "newCode": "15003",
+    "nameZh": "波盘/英制"
+  },
+  {
+    "code": "15037",
+    "originalCode": "50326-X3A-PT",
+    "newCode": "15037",
+    "nameZh": "电瓶盖(电池盖)"
+  },
+  {
+    "code": "15052",
+    "originalCode": "50351-ARA-PT",
+    "newCode": "15052",
+    "nameZh": "引擎吊架+衬套15/件"
+  },
+  {
+    "code": "15053",
+    "originalCode": "50351-ARA-XS-SYM",
+    "newCode": "15053",
+    "nameZh": "引擎吊架"
+  },
+  {
+    "code": "15058",
+    "originalCode": "50352-ADB-PT",
+    "newCode": "15058",
+    "nameZh": "吊架胶/制动橡皮"
+  },
+  {
+    "code": "15060",
+    "originalCode": "50352-FC-A",
+    "newCode": "15060",
+    "nameZh": "吊架胶/橡皮"
+  },
+  {
+    "code": "15077",
+    "originalCode": "50500-F6C-X4A-PT",
+    "newCode": "15077",
+    "nameZh": "主脚架(大脚架)1件15 高"
+  },
+  {
+    "code": "15078",
+    "originalCode": "50500-F6C-XS-SYM",
+    "newCode": "15078",
+    "nameZh": "大脚架"
+  },
+  {
+    "code": "15092",
+    "originalCode": "50504-Z6A-XS-SYM",
+    "newCode": "15092",
+    "nameZh": "大脚架套环 大脚架衬套10.2*29"
+  },
+  {
+    "code": "15095",
+    "originalCode": "50505-KV7-FC",
+    "newCode": "15095",
+    "nameZh": "主脚架胶(大脚架胶)"
+  },
+  {
+    "code": "15107",
+    "originalCode": "50512-ARA-PT",
+    "newCode": "15107",
+    "nameZh": "大脚架轴 10*190"
+  },
+  {
+    "code": "15140",
+    "originalCode": "50530-Z7G-PT",
+    "newCode": "15140",
+    "nameZh": "侧脚架"
+  },
+  {
+    "code": "15141",
+    "originalCode": "50530-Z7G-XS-SYM",
+    "newCode": "15141",
+    "nameZh": "侧脚架"
+  },
+  {
+    "code": "15170",
+    "originalCode": "50710-ATA-PT",
+    "newCode": "15170",
+    "nameZh": "左右脚踏组 脚蹬总成"
+  },
+  {
+    "code": "15171",
+    "originalCode": "50710-ATA-XS-SYM",
+    "newCode": "15171",
+    "nameZh": "左右脚踏组 脚蹬"
+  },
+  {
+    "code": "15174",
+    "originalCode": "50711-ATA-PT",
+    "newCode": "15174",
+    "nameZh": "左右脚踏 脚蹬 单 不带黑铁"
+  },
+  {
+    "code": "15214",
+    "originalCode": "51400-APA-PT-BL",
+    "newCode": "15214",
+    "nameZh": "前避震 黑色 轴孔450"
+  },
+  {
+    "code": "15215",
+    "originalCode": "51400-APA-PTZC-SL",
+    "newCode": "15215",
+    "nameZh": "前避震 银色 轴孔450"
+  },
+  {
+    "code": "15216",
+    "originalCode": "51400-APA-XS-SYM",
+    "newCode": "15216",
+    "nameZh": "右前避震"
+  },
+  {
+    "code": "15255",
+    "originalCode": "51500-APA-XS-SYM",
+    "newCode": "15255",
+    "nameZh": "左前避震"
+  },
+  {
+    "code": "15275",
+    "originalCode": "52400-AR1-PT-BL",
+    "newCode": "15275",
+    "nameZh": "后避震(后叉)/双H黑色325 1*20支"
+  },
+  {
+    "code": "15276",
+    "originalCode": "52400-AR1-PT-RED",
+    "newCode": "15276",
+    "nameZh": "后避震 后叉 双 红色 325"
+  },
+  {
+    "code": "15327",
+    "originalCode": "53100-S1F-PT",
+    "newCode": "15327",
+    "nameZh": "左右手把胶"
+  },
+  {
+    "code": "15328",
+    "originalCode": "53100-S1F-XS-SYM",
+    "newCode": "15328",
+    "nameZh": "左右手把胶"
+  },
+  {
+    "code": "15359",
+    "originalCode": "53140-S1F-PT",
+    "newCode": "15359",
+    "nameZh": "右手把胶"
+  },
+  {
+    "code": "15375",
+    "originalCode": "53166-S1F-PT",
+    "newCode": "15375",
+    "nameZh": "左手把胶"
+  },
+  {
+    "code": "15380",
+    "originalCode": "53167-8-H09-XS-SYM",
+    "newCode": "15380",
+    "nameZh": "油门码"
+  },
+  {
+    "code": "15384",
+    "originalCode": "53168-FID-FC-A",
+    "newCode": "15384",
+    "nameZh": "油门码/A/胶"
+  },
+  {
+    "code": "15385",
+    "originalCode": "53168-FID-FC-A-L",
+    "newCode": "15385",
+    "nameZh": "油门码/A/铝"
+  },
+  {
+    "code": "15394",
+    "originalCode": "53175-AAA-XS-SYM",
+    "newCode": "15394",
+    "nameZh": "右把手拉杆/右牛角 碟"
+  },
+  {
+    "code": "15395",
+    "originalCode": "53175-AAA-ZFZK",
+    "newCode": "15395",
+    "nameZh": "右牛角/银 碟刹"
+  },
+  {
+    "code": "15405",
+    "originalCode": "53175-SYMPHONY-FCA",
+    "newCode": "15405",
+    "nameZh": "L+R牛角/各色/A级"
+  },
+  {
+    "code": "15406",
+    "originalCode": "53175-SYMPHONY-FCB",
+    "newCode": "15406",
+    "nameZh": "L+R牛角/各色/B级"
+  },
+  {
+    "code": "15409",
+    "originalCode": "53178-ARB-XS-SYM",
+    "newCode": "15409",
+    "nameZh": "左刹车拉杆(左牛角)碟"
+  },
+  {
+    "code": "15410",
+    "originalCode": "53178-ARB-ZFZK",
+    "newCode": "15410",
+    "nameZh": "左拉杆/左牛角/碟刹银"
+  },
+  {
+    "code": "15427",
+    "originalCode": "53178-XBA-XS-SYM",
+    "newCode": "15427",
+    "nameZh": "左拉杆(左牛角"
+  },
+  {
+    "code": "15494",
+    "originalCode": "53200-APG-Z7A-PT",
+    "newCode": "15494",
+    "nameZh": "转向主杆/三星"
+  },
+  {
+    "code": "15495",
+    "originalCode": "53200-APG-Z7A-PT-A",
+    "newCode": "15495",
+    "nameZh": "转向主杆/三星/实心"
+  },
+  {
+    "code": "15570",
+    "originalCode": "53205-X3A-PT",
+    "newCode": "15570",
+    "nameZh": "灯箱、前把手盖1*10"
+  },
+  {
+    "code": "15581",
+    "originalCode": "53206-APA-PT",
+    "newCode": "15581",
+    "nameZh": "手把后盖/米壳 黑"
+  },
+  {
+    "code": "15704",
+    "originalCode": "61101-X3A-PT",
+    "newCode": "15704",
+    "nameZh": "前土除/前挡泥板"
+  },
+  {
+    "code": "15713",
+    "originalCode": "64203-N3H-XS-SYM",
+    "newCode": "15713",
+    "nameZh": "遮阳板"
+  },
+  {
+    "code": "15721",
+    "originalCode": "64210-X3A-PT",
+    "newCode": "15721",
+    "nameZh": "遮阳板 头罩玻璃"
+  },
+  {
+    "code": "15725",
+    "originalCode": "64300-X3A-PT",
+    "newCode": "15725",
+    "nameZh": "前内挡泥板/扰流罩"
+  },
+  {
+    "code": "15787",
+    "originalCode": "64302-X3A-PT",
+    "newCode": "15787",
+    "nameZh": "前顶盖/前大板装饰盖"
+  },
+  {
+    "code": "16057",
+    "originalCode": "80100-X3A-PT",
+    "newCode": "16057",
+    "nameZh": "后土除/大"
+  },
+  {
+    "code": "16080",
+    "originalCode": "80106-ARA-PT",
+    "newCode": "16080",
+    "nameZh": "后土除/小"
+  },
+  {
+    "code": "16110",
+    "originalCode": "81131-ARA-PT",
+    "newCode": "16110",
+    "nameZh": "内箱"
+  },
+  {
+    "code": "16213",
+    "originalCode": "83500-83600-X3A-PT",
+    "newCode": "16213",
+    "nameZh": "后边盖"
+  },
+  {
+    "code": "16256",
+    "originalCode": "83520-APA-PT",
+    "newCode": "16256",
+    "nameZh": "右边轨 1*20对"
+  },
+  {
+    "code": "16270",
+    "originalCode": "8352A-APA-PT",
+    "newCode": "16270",
+    "nameZh": "左右边轨 1*20对"
+  },
+  {
+    "code": "16315",
+    "originalCode": "86102-SR-PT",
+    "newCode": "16315",
+    "nameZh": "前大板贴纸 4片"
+  },
+  {
+    "code": "16327",
+    "originalCode": "88110-120-ANA-PT-A",
+    "newCode": "16327",
+    "nameZh": "后视镜 / 双螺丝"
+  },
+  {
+    "code": "16349",
+    "originalCode": "88110-LDA-BD1117-10MM",
+    "newCode": "16349",
+    "nameZh": "叶子形后视镜-10mm"
+  },
+  {
+    "code": "16421",
+    "originalCode": "90105-ARA-XS-SYM",
+    "newCode": "16421",
+    "nameZh": "发动机吊架螺栓 中轴191*10"
+  },
+  {
+    "code": "16422",
+    "originalCode": "90105-KR3-FC",
+    "newCode": "16422",
+    "nameZh": "刹车碟螺丝/短"
+  },
+  {
+    "code": "16427",
+    "originalCode": "90115-GE0-PT",
+    "newCode": "16427",
+    "nameZh": "一字牛角螺丝配普通螺母"
+  },
+  {
+    "code": "16435",
+    "originalCode": "90305-M9Q-PT",
+    "newCode": "16435",
+    "nameZh": "后轴罗母自锁/16#"
+  },
+  {
+    "code": "16470",
+    "originalCode": "91101-M9Q-FC",
+    "newCode": "16470",
+    "nameZh": "起动铁珠(带销，簧)"
+  },
+  {
+    "code": "16523",
+    "originalCode": "95801-08045-FC",
+    "newCode": "16523",
+    "nameZh": "六角缘面螺旋栓8*45"
+  },
+  {
+    "code": "16525",
+    "originalCode": "96001-06022-PT",
+    "newCode": "16525",
+    "nameZh": "排气管垫圈+螺丝"
+  },
+  {
+    "code": "16568",
+    "originalCode": "96211-GY6-FC-5_",
+    "newCode": "16568",
+    "nameZh": "上端钢珠/5#"
+  },
+  {
+    "code": "16569",
+    "originalCode": "96211-GY6-FC-8_",
+    "newCode": "16569",
+    "nameZh": "下端钢珠/8#"
+  },
+  {
+    "code": "16618",
+    "originalCode": "44800-APA-SYM",
+    "newCode": "16618",
+    "nameZh": "计速器/米齿"
+  },
+  {
+    "code": "16637",
+    "originalCode": "14100-FID125-PTSY",
+    "newCode": "16637",
+    "nameZh": "凸轮/新款"
+  },
+  {
+    "code": "16662",
+    "originalCode": "35150-M9Q-9150-PT",
+    "newCode": "16662",
+    "nameZh": "五大开关"
+  },
+  {
+    "code": "16674",
+    "originalCode": "23200-M9Q-PT",
+    "newCode": "16674",
+    "nameZh": "皮带夹"
+  },
+  {
+    "code": "16677",
+    "originalCode": "91201-HHA-FC",
+    "newCode": "16677",
+    "nameZh": "全车油封"
+  },
+  {
+    "code": "16684",
+    "originalCode": "35270-Z7C-PT",
+    "newCode": "16684",
+    "nameZh": "侧脚架开关"
+  },
+  {
+    "code": "16734",
+    "originalCode": "1121A-ARA150-PT",
+    "newCode": "16734",
+    "nameZh": "大修垫/配缸头胶圈"
+  },
+  {
+    "code": "16750",
+    "originalCode": "3120A-ARA-PT",
+    "newCode": "16750",
+    "nameZh": "起动马达 带线"
+  },
+  {
+    "code": "16791",
+    "originalCode": "81141-X3A-PT",
+    "newCode": "16791",
+    "nameZh": "内箱盖"
+  },
+  {
+    "code": "16814",
+    "originalCode": "2020C-AR1-FCB",
+    "newCode": "16814",
+    "nameZh": "二轴二齿"
+  },
+  {
+    "code": "16815",
+    "originalCode": "2301A-F6C-PTA",
+    "newCode": "16815",
+    "nameZh": "皮带轮总成+盖"
+  },
+  {
+    "code": "16843",
+    "originalCode": "33120-ATA-PT",
+    "newCode": "16843",
+    "nameZh": "前大灯玻璃"
+  },
+  {
+    "code": "16914",
+    "originalCode": "42311-H9A-PT",
+    "newCode": "16914",
+    "nameZh": "后平叉衬套"
+  },
+  {
+    "code": "16958",
+    "originalCode": "53270-X3A-HT50CM",
+    "newCode": "16958",
+    "nameZh": "把手导流罩/高风片/50cm*67"
+  },
+  {
+    "code": "16959",
+    "originalCode": "5327B-X3A-PT",
+    "newCode": "16959",
+    "nameZh": "风片支架"
+  },
+  {
+    "code": "16964",
+    "originalCode": "23411-A61-HT",
+    "newCode": "16964",
+    "nameZh": "驱动轴"
+  },
+  {
+    "code": "17030",
+    "originalCode": "53100-ARB-XS-SYM",
+    "newCode": "17030",
+    "nameZh": "方向手把(车把)"
+  },
+  {
+    "code": "17097",
+    "originalCode": "1471A-F6A-XS-SYM",
+    "newCode": "17097",
+    "nameZh": "进排气门/付"
+  }
+]
